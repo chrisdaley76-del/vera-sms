@@ -69,17 +69,20 @@ footer {
 <body>
   <main>
     <h1>SMS Opt-In</h1>
-    <p class="meta">Program: VERA (vera alerts)<br>Last updated: December 10, 2026</p>
+    <p class="meta">Program: VERA (vera alerts)<br>Last updated: December 11, 2026</p>
     <nav>
       <a href="index.html">Home</a>
       <a href="privacy.html">Privacy Policy</a>
       <a href="terms.html">Terms &amp; Conditions</a>
     </nav>
 
-    <p>This page explains how people sign up for the <strong>VERA</strong> SMS program. VERA is Chris Daley&rsquo;s personal AI assistant. It texts only one person: its owner, Chris Daley. No other person is enrolled, messaged, or asked to opt in. Consent is not a condition of purchase of any goods or services.</p>
+    <p>This page explains how people sign up for the <strong>VERA</strong> SMS program. VERA is Chris Daley&rsquo;s personal AI assistant. It texts only two people: its owner, Chris Daley, and one additional adult member of his household whom he has authorized (the &ldquo;household member&rdquo;). Each of them is texted only after opting in from their own mobile phone. No other person is enrolled, messaged, or asked to opt in. Consent is not a condition of purchase of any goods or services.</p>
 
     <h2>Message types</h2>
-    <p>Personal assistant alerts and reminders: task status updates, reminders, and system alerts that the owner asked VERA to send him.</p>
+    <ul>
+      <li><strong>Owner:</strong> personal assistant alerts and reminders: task status updates, reminders, and system alerts that the owner asked VERA to send him.</li>
+      <li><strong>Household member:</strong> household Finance messages only: short notices that a Finance task finished or needs attention, and text replies to Finance questions that she herself texts to VERA. VERA does not send her the owner&rsquo;s alerts or any other topic, and does not reply to texts that are not about household Finance.</li>
+    </ul>
 
     <h2>How the owner opts in</h2>
     <p>There are two sign-up methods. Both are used only by the account owner, Chris Daley.</p>
@@ -87,6 +90,9 @@ footer {
       <li><strong>Method 1: Consent checkbox in VERA&rsquo;s owner Settings.</strong> The owner signs in to VERA, opens Settings, and finds the SMS section. The SMS consent checkbox is unchecked by default. SMS alerts are enabled only when the owner checks the box himself and saves.</li>
       <li><strong>Method 2: Text START to the VERA number.</strong> The owner sends the keyword START from his own mobile phone to the VERA number. VERA replies with the confirmation message shown below.</li>
     </ol>
+
+    <h2>How the household member opts in</h2>
+    <p>There is one sign-up method. The household member sends the keyword <strong>START</strong> from her own mobile phone to the VERA number, after reading the consent language below. VERA never texts her first. The owner cannot enroll her by typing in her number, and no text is sent to her number until she has texted START herself. VERA replies with the household member confirmation message shown below.</p>
 
     <h2>Consent language shown to the owner</h2>
     <p>This is the consent screen element in VERA&rsquo;s owner Settings, reproduced as it appears:</p>
@@ -99,13 +105,23 @@ footer {
     </div>
     <p>The box is unchecked until the owner checks it. Consent is not a condition of purchase.</p>
 
-    <h2>Opt-in confirmation message</h2>
+    <h2>Consent language shown to the household member</h2>
+    <p>The household member is shown this text before she opts in. Texting START to the VERA number is her agreement to it:</p>
+    <div class="consent">
+      <p class="ui-title">Text START to the VERA number</p>
+      <p>By texting START to the VERA number, I agree to receive VERA household Finance alerts and replies by SMS from VERA. Message frequency varies, up to about 10 messages per day. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. See the <a href="privacy.html">Privacy Policy</a> and <a href="terms.html">Terms &amp; Conditions</a>.</p>
+    </div>
+    <p>Consent is not a condition of purchase.</p>
+
+    <h2>Opt-in confirmation messages</h2>
     <p>After the owner opts in, VERA sends this one message:</p>
-    <blockquote>VERA: You are opted in to VERA personal assistant alerts and reminders. Message frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help. Privacy: https://chrisdaley76-del.github.io/vera-sms/privacy.html Terms: https://chrisdaley76-del.github.io/vera-sms/terms.html</blockquote>
+    <blockquote>VERA: You are opted in to VERA personal assistant alerts and reminders. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help.</blockquote>
+    <p>After the household member opts in, VERA sends her this one message:</p>
+    <blockquote>VERA: You are opted in to VERA household Finance alerts and replies. Msg frequency varies. Msg &amp; data rates may apply. Reply STOP to opt out, HELP for help.</blockquote>
 
     <h2>Opting out and getting help</h2>
     <ul>
-      <li>Reply <strong>STOP</strong> at any time to opt out. VERA confirms and sends no more messages until the owner opts in again.</li>
+      <li>Reply <strong>STOP</strong> at any time to opt out. Each person opts out only for themselves. VERA confirms and sends that person no more messages until they opt in again. The owner can also remove the household member at any time.</li>
       <li>Reply <strong>START</strong> to opt back in.</li>
       <li>Reply <strong>HELP</strong> for help.</li>
     </ul>
